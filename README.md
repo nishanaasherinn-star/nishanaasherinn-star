@@ -28,7 +28,18 @@ I specialize in working with datasets, performing data cleaning and transformati
 - **SQL Projects** – Database design, querying, and data analysis using MySQL.
 - **Power BI Projects** – Interactive dashboards and business data visualization.
 
+ ### 🛠️ Tools & Technologies
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+</p>
+
 ### 🤝 Connect With Me
 
-- LinkedIn: [Add Your LinkedIn Profile URL](https://www.linkedin.com/)
-- GitHub: [My GitHub Profile](https://github.com/)
+- LinkedIn: https://www.linkedin.com/in/nishana-sherin-dataanalyst/
+- GitHub:https://github.com/nishanaasherinn-star/nishanaasherinn-star
+---
+
