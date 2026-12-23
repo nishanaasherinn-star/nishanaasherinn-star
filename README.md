@@ -40,6 +40,5 @@ I specialize in working with datasets, performing data cleaning and transformati
 ### 🤝 Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/nishana-sherin-dataanalyst/
-- GitHub:https://github.com/nishanaasherinn-star/nishanaasherinn-star
 ---
 
