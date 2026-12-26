@@ -1,44 +1,35 @@
-# Hi, I'm Nishana Sherin 👋
+<div align="center">
 
-### Data Analyst | Excel | SQL | Power BI | Python
+![Nishana Sherin - Data Analyst](profile_banner.gif)
 
-I am a Data Analyst passionate about transforming raw data into meaningful insights through data analysis, visualization, and problem-solving.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/nishana-sherin-dataanalyst/)
 
-I specialize in working with datasets, performing data cleaning and transformation, analyzing business trends, and developing interactive dashboards to support data-driven decisions.
+</div>
 
-### 🛠️ Technical Skills
+## 👋 About Me
+I am a Data Analyst passionate about turning raw data into meaningful insights. I clean and transform data, analyse business trends and build interactive dashboards that support data-driven decisions.
 
-- **Microsoft Excel:** Data Cleaning, Pivot Tables, Lookup Functions, Data Analysis
-- **SQL:** MySQL, Joins, Subqueries, CTEs, Window Functions
-- **Power BI:** Power Query, DAX, Data Modeling, Interactive Dashboards
-- **Python:** Data Analysis, Data Manipulation
-
-### 📊 Areas of Expertise
-
-- Data Cleaning & Transformation
-- Exploratory Data Analysis
-- Data Visualization
-- Dashboard Development
-- Business Insights & Analysis
-- Database Management
-
-### 📁 Featured Projects
-
-- **Excel Projects** – Data analysis and business insights using Excel.
-- **SQL Projects** – Database design, querying, and data analysis using MySQL.
-- **Power BI Projects** – Interactive dashboards and business data visualization.
-
- ### 🛠️ Tools & Technologies
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+## 🛠️ Tools & Technologies
+<p>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 </p>
 
-### 🤝 Connect With Me
+| Tool | Skills |
+|---|---|
+| **Excel** | Data cleaning, Pivot Tables, lookup functions, analysis |
+| **SQL** | Joins, subqueries, CTEs, window functions |
+| **Power BI** | Power Query, DAX, data modeling, dashboards |
+| **Python** | Data analysis and manipulation |
 
-- LinkedIn: https://www.linkedin.com/in/nishana-sherin-dataanalyst/
----
+## 📁 Featured Projects
+| Project | Tool | About |
+|---|---|---|
+| [Zomato Data Analysis](https://github.com/nishanaasherinn-star/zomato-sql-analysis) | MySQL | Data cleaning and 20 business questions |
+| DataCo Supply Chain Data Analysis | Excel | Supply chain data analysis |
+| Healthcare Data Analysis and Insights | Excel | Healthcare dashboard |
 
+## 📊 Areas of Expertise
+`Data Cleaning` `Exploratory Data Analysis` `Data Visualization` `Dashboards` `Business Insights` `Database Management`
